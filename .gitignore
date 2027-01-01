@@ -1,0 +1,7 @@
+# Default deny, including captures, credentials, logs and generated playlists.
+*
+!/.gitignore
+!/README.md
+!/roja.py
+!/test_roja.py
+!/sample.json
