@@ -1,0 +1,4 @@
+[
+  {"id":"001","name":"தமிழ் Demo","category":"TAMIL","format":"hls","stream_url":"https://example.invalid/demo.m3u8"},
+  {"id":2,"name":"Demo News","category":"NEWS","format":"dash","stream_url":"https://example.invalid/demo.mpd"}
+]
